@@ -80,6 +80,14 @@ python -m pip install pandas numpy matplotlib seaborn requests
 
 If `tkinter` is unavailable, install or repair Python with the Tkinter option enabled.
 
+## Standalone Executable Recommendation
+
+For normal use and distribution, it is recommended to export the desktop application ([clarity_app.py](./py_files/clarity_app.py)) as a Windows executable first. The exported application is the full standalone package and includes the desktop interface, data pipeline, charting, settings, automatic fetches, and Windows daily scheduling.
+
+Use the app executable rather than exporting [clarity_pipeline.py](./py_files/clarity_pipeline.py) or [run_daily.py](./py_files/run_daily.py) separately as the primary installation. The standalone app can run interactively and also use its built-in `--daily` headless mode for scheduled Task Scheduler runs. Keep separate pipeline or runner executables only for specialised command-line or server deployments.
+
+After exporting the app, users do not need to install Python or the Python packages listed in this README to use the executable. Python dependencies must still be available when building the executable.
+
 ## API Token Setup
 
 The application resolves the API token in the following order:
