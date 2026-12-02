@@ -46,7 +46,7 @@ os.chdir(APP_DIR)  # the pipeline uses relative paths (token.txt, data_raw.csv .
 if APP_DIR not in sys.path:
     sys.path.insert(0, APP_DIR)
 
-import clarity_pipeline as backend  # noqa: E402
+import py_files.clarity_pipeline as backend  # noqa: E402
 
 SETTINGS_FILE = os.path.join(APP_DIR, "clarity_app_settings.json")
 
